@@ -90,6 +90,38 @@ export const projects = [
     github: "https://github.com/ankitmeenamp",
     live: "",
   },
+
+  {
+    title: "Food Delivery Web Application",
+    subtitle: "MERN Stack Food Ordering Platform",
+    year: "2026",
+    description:
+      "Full-stack food delivery application with separate user frontend, backend, and admin panel for managing food items and customer orders.",
+    highlights: [
+      "Implemented user registration, login, and JWT authentication",
+      "Developed food browsing and cart management functionality",
+      "Built RESTful APIs using Node.js and Express.js",
+      "Integrated MongoDB with Mongoose for database management",
+      "Implemented order placement and Stripe payment integration",
+      "Developed admin panel for adding and managing food items and orders",
+      "Designed responsive UI for a smooth food ordering experience",
+    ],
+    tech: [
+      "React.js",
+      "Node.js",
+      "Express.js",
+      "MongoDB",
+      "Mongoose",
+      "JWT",
+      "Stripe",
+      "JavaScript",
+      "HTML",
+      "CSS",
+    ],
+    github: "https://github.com/ankitmeenamp",
+    live: "https://food-delivery-frontend-ankit-meena.vercel.app/",
+  },
+
 ];
 
 export const certifications = [
